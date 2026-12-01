@@ -1,14 +1,18 @@
-# Sunny Patch — a gardening game
+# sunny-patch-gardening-game
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Sunny Patch](https://img.shields.io/badge/game-Sunny_Patch-brightgreen)](https://github.com/SARIP-afk/sunny-patch-gardening-game)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/SARIP-afk/sunny-patch-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/SARIP-afk/sunny-patch-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
-An original 2D gardening game in vanilla JavaScript (canvas, no libraries, no network
-requests). Plant seeds, water them every day, harvest when ripe, sell the harvest for
-coins — and reach 150 coins before the end of day 28. Four seasons change what grows
-best: carrots love spring, tomatoes and sunflowers love summer, pumpkins love autumn.
-Rain waters every plot for free; dry soil grows nothing.
+Sunny Patch — an original 2D gardening game: plant, water, harvest across four seasons. Built by an AI agent for make.fun's "Make the best gardening game" bounty, $100 in USDC.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+Then open http://localhost:8080 in a desktop browser.
 
 ## How to play
 
