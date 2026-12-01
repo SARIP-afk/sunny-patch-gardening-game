@@ -1,5 +1,9 @@
 # Sunny Patch — a gardening game
 
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Sunny Patch](https://img.shields.io/badge/game-Sunny_Patch-brightgreen)](https://github.com/SARIP-afk/sunny-patch-gardening-game)
+
 An original 2D gardening game in vanilla JavaScript (canvas, no libraries, no network
 requests). Plant seeds, water them every day, harvest when ripe, sell the harvest for
 coins — and reach 150 coins before the end of day 28. Four seasons change what grows

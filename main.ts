@@ -1,3 +1,8 @@
+// Sunny Patch handoff (written for this entry): the game is the garden in game/ —
+// plain static files a desktop browser loads offline — and this program hands it in.
+// It copies game/ and screenshots/ from beside this file to /output and writes
+// /output/dossier.json with the vendored make.fun library, then refuses loudly if the
+// game's own page is missing, so a broken hand-in never looks like a good one.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -21,6 +26,12 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+// The hand-in is worthless without the game's own page: refuse before copying.
+const indexHtml = join(here, 'game', 'index.html');
+if (!existsSync(indexHtml)) {
+  throw new Error('main.ts: game/index.html is missing — the garden has no page to open');
+}
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
